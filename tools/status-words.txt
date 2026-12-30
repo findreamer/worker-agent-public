@@ -1,0 +1,12 @@
+# 台账状态词单一事实源（2026-12-24 抽取，根因=词表双处维护漂移，同族四犯 12-16/12-21/12-22/12-24）
+# 消费方：board-generate.mjs（ledgerStatus）/ board-diff.sh（ledger_status）——新增状态词只改本文件
+# 约定：行首纯状态词；装饰写法「done｜PASS｜摘要」按行首词解析
+done
+failed
+cancelled
+closed
+needs_input
+blocked
+running
+planned
+queued

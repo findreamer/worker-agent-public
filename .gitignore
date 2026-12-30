@@ -1,0 +1,48 @@
+# worktree 作业区（代码在项目仓库，worktree 只是本地作业副本）
+worktrees/
+
+# 台账归档运行时文件
+tasks/archive/archive.log
+tasks/archive/.lock
+
+# ── 运行时产物（2026-12-17 治理：Worker 执行痕迹不入库，档案价值在 task-card/progress/HANDOFF/SPEC/报告）──
+# 任务临时凭证（Owner 口述账号/密码，仅本地使用，绝不入库）
+tasks/*/credentials.local
+tasks/*/heartbeat.log
+tasks/*/hl.done
+tasks/*/hl.status
+tasks/*/runner.sh
+tasks/*/notify-chat.txt
+tasks/*/notify-thread.txt
+tasks/*/notify-failed.log
+tasks/*/result.json
+tasks/*/decision-pushed.flag
+tasks/*/browser/
+tasks/*/screenshots/
+*.png
+draft_*/
+*.ndjson
+*.log
+!tools/**/*.log
+tasks/*/watchdog.sh
+tasks/daily-brief-*.md
+
+
+# ── 看板派生文件（board-generate.mjs 随时可重算）──
+factory/board.json
+factory/port.txt
+factory/diff-*.log
+factory/dashboard.html
+tasks/*/deck-shot-*.html
+tasks/*/deck-smoke*.html
+tasks/*/msg-list-check*.txt
+tasks/*/send-*.log
+
+# ── 机器本地文件（双机共享仓，2026-12-21）──
+# open_id 应用维度两机不同、Worker 模型 pin 各机自定——各机自建不入库
+tools/.owner-open-id
+tools/.worker-model.local
+
+# ── 测试凭据（Owner 授权测试用，绝不入库 2026-12-22）──
+tasks/*/test-account.txt
+tasks/*/credentials.txt
